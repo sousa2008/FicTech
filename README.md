@@ -1,64 +1,40 @@
-# FicTech 🚀
+# FicTech
 
-Portal da FicTech, iniciativa acadêmica de extensão do curso de Análise e Desenvolvimento de Sistemas (ADS) do IFSP Campus Guarulhos. O projeto aproxima competências de engenharia de software das demandas de empresas, parceiros e da comunidade local.
+Portal da FicTech, iniciativa acadêmica de extensão do curso de Análise e Desenvolvimento de Sistemas do IFSP Campus Guarulhos.
 
-## 📌 Sobre o Projeto
+- [Início](index.html) — equipe no campus, missão, visão e valores, ações de extensão, perfis e localização.
+- [Quem somos](quem-somos.html) — origem e quatro frentes de extensão.
+- [Equipe](personas.html) — fichas profissionais dos cinco integrantes.
+- [Contato](contato.php) — formulário PHP com registro em MySQL e notificação ao Scrum Master.
 
-O site está organizado em uma página única (`index.html`) com as seguintes áreas:
+## Visualização local
 
-- Apresentação institucional, missão, visão e valores.
-- Especialidades e tecnologias da equipe.
-- Quatro frentes de extensão: consultoria, capacitação, prestação de serviços e engenharia de software.
-- Galeria interativa com os cinco integrantes.
-- Formulário visual para registro de demandas.
+Na raiz do projeto, rode `php -S 127.0.0.1:8000` e acesse [127.0.0.1:8000](http://127.0.0.1:8000). As páginas estáticas não exigem dependências nem etapa de build. O envio precisa de PDO MySQL, um banco configurado e um servidor de e-mail.
 
-O formulário atualmente simula o envio no navegador: ele exibe uma confirmação, mas ainda não transmite nem armazena as informações. Não há backend PHP nem integração com banco de dados nesta versão.
+## Configuração no cPanel
 
-🛠️ Tecnologias e Infraestrutura
+1. No [assistente de bancos de dados do cPanel](https://docs.cpanel.net/cpanel/databases/database-wizard/), crie um banco MySQL e associe um usuário a ele. Importe [schema.sql](docs/schema.sql) pelo phpMyAdmin no banco escolhido. O usuário do site precisa de `SELECT`, `INSERT` e `UPDATE` na tabela `mensagens`.
+2. Crie `fictech-config.php` fora da raiz pública, no diretório imediatamente acima da raiz pública configurada para o domínio. Se o arquivo estiver em outro local, configure `FICTECH_CONFIG` no ambiente do PHP com o caminho absoluto de um arquivo privado. Use o host, o nome do banco e o usuário completos fornecidos pelo cPanel.
 
-- HTML5 e CSS3 para estrutura e apresentação.
-- JavaScript para interações da página, galeria, animações e efeitos WebGL.
-- Google Fonts para carregamento das famílias tipográficas.
-- Git e GitHub para controle de versão e colaboração.
-- Hospedagem cPanel com integração de deploy via Git, conforme a configuração registrada para o projeto.
+   ```php
+   <?php
+   return [
+       'dsn' => 'mysql:host=localhost;dbname=conta_fictech;charset=utf8mb4',
+       'db_user' => 'conta_fictech_web',
+       'db_password' => 'PREENCHER_FORA_DO_GIT',
+       'mail_from' => 'caixa-autorizada@dominio-do-site.example',
+       'mail_to' => 'email-confirmado-do-scrum-master@example.org',
+   ];
+   ```
+3. Use como remetente uma caixa autorizada pela hospedagem e, como destinatário, o endereço confirmado do Scrum Master. O formulário usa o e-mail informado pelo visitante como endereço de resposta.
+4. Com o site publicado em HTTPS e o PHP configurado para registrar erros apenas no servidor, envie uma mensagem de teste. Verifique o registro no MySQL e o recebimento na caixa postal. `notificacao_aceita_em` registra a aceitação pelo serviço de e-mail. Para acompanhar mensagens sem confirmação de encaminhamento, consulte `SELECT id, recebida_em FROM mensagens WHERE notificacao_aceita_em IS NULL ORDER BY id;`.
 
-## Estrutura do repositório
+## Fluxo Git
 
-```text
-.
-├── index.html       # Página principal do portal
-├── style.css        # Estilos e layout responsivo
-├── main.js          # Interações e efeitos da página
-└── docs/
-	├── CONTEXT.md   # Contexto, decisões e roadmap
-	├── DESIGN.md    # Sistema visual e arquitetura planejada
-	└── PRODUCT.md   # Público, objetivos e escopo do produto
-```
+Crie a branch de trabalho a partir da `main` e sincronize com `git pull --ff-only origin main` antes de editar. Envie a branch e abra um pull request para revisão do Scrum Master.
 
-As páginas antigas `quem-somos.html` e `personas.html` foram removidas; o conteúdo institucional e a apresentação da equipe estão, no momento, na página principal.
+## Documentação de referência
 
-## Como visualizar localmente
-
-Abra `index.html` diretamente no navegador ou use a extensão Live Server do VS Code. O projeto não requer instalação de dependências ou etapa de build.
-
-## Evolução do projeto
-
-- **6 de novembro de 2026:** criação da estrutura inicial do portal e restauração do README.
-- **10 de novembro de 2026:** envio de uma nova implementação da landing page, com HTML, CSS e JavaScript.
-- **11 de novembro de 2026:** merge da landing page na `main`, remoção de páginas obsoletas e inclusão da documentação de contexto, produto e design em `docs/`.
-
-O histórico pode ser consultado com `git log --graph --oneline --all`. O desenvolvimento é integrado à `main` por merges; a documentação do projeto registra o uso de branches e revisão por pull request.
-
-## 👥 Equipe 
-
-- **Lucas de Sousa e Silva:** Scrum Master líder e desenvolvimento back-end.
-- **João Vitor Souza da Silva:** Scrum Master suplente e desenvolvimento back-end.
-- **Enzo Gabriel Cortinove Gomes:** desenvolvimento front-end.
-- **Gustavo Menezes Garcia:** banco de dados e testes.
-- **Nikolas Alcantara Deodato:** desenvolvimento front-end e segurança.
-
-## Documentação
-
-- [Contexto e roadmap](docs/CONTEXT.md)
+- [Contexto e histórico](docs/CONTEXT.md)
+- [Design e dados dos integrantes](docs/DESIGN.md)
 - [Produto e público-alvo](docs/PRODUCT.md)
-- [Design e arquitetura planejada](docs/DESIGN.md)
