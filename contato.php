@@ -13,7 +13,7 @@ function saveAndNotify(array $values): bool
 {
     // Keep this file outside the public document root and outside Git.
     $documentRoot = rtrim($_SERVER['DOCUMENT_ROOT'] ?? __DIR__, '/\\');
-    $configPath = getenv('FICTECH_CONFIG') ?: dirname($documentRoot) . '/fictech-config.php';
+    $configPath = getenv('FICTECH_CONFIG') ?: dirname(__DIR__) . '/fictech-config.php';
     if (!is_readable($configPath)) {
         throw new RuntimeException('Arquivo de configuração indisponível.');
     }
