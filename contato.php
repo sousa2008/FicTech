@@ -139,7 +139,7 @@ if (!session_start(['cookie_httponly' => true, 'cookie_samesite' => 'Lax', 'cook
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090511">
+  <meta name="theme-color" content="#FAF9FC">
   <meta name="description" content="Envie sua demanda de extensão para a equipe FicTech.">
   <title>Contato | FicTech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -152,8 +152,11 @@ if (!session_start(['cookie_httponly' => true, 'cookie_samesite' => 'Lax', 'cook
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true"></span></button>
+    <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span>Menu</span>
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
     <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
       <a href="index.html">Início</a>
       <a href="quem-somos.html">Quem somos</a>
@@ -163,40 +166,80 @@ if (!session_start(['cookie_httponly' => true, 'cookie_samesite' => 'Lax', 'cook
   </div>
 </header>
 <main id="conteudo">
-  <section class="page-intro container">
-    <p class="eyebrow">Contato</p>
-    <h1>Conte o que você precisa.</h1>
-    <p class="lead">Descreva a sua demanda para a equipe avaliar como a FicTech pode ajudar.</p>
+  <section class="page-intro" aria-labelledby="page-title">
+    <div class="container page-intro-grid">
+      <h1 id="page-title">Conte o que você precisa.</h1>
+      <p class="lead">Descreva a sua demanda para a equipe avaliar como a FicTech pode ajudar.</p>
+    </div>
   </section>
-  <section class="container contact-layout" aria-labelledby="form-title">
-    <aside class="contact-aside"><h2>Como funciona</h2><p>Conte qual é o problema, quem será beneficiado e o que você espera alcançar. A equipe usa essas informações para avaliar a demanda e entrar em contato pelo e-mail informado.</p><a class="text-link" href="quem-somos.html#frentes-title">Conheça as frentes de extensão <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></aside>
-    <div class="card form-card">
-      <h2 id="form-title">Envie sua mensagem</h2>
-      <?php if ($notice): ?>
-        <p class="notice" role="status"><?= escape($notice) ?></p>
-      <?php endif; ?>
-      <?php if ($error): ?>
-        <p class="notice notice-error" role="alert"><?= escape($error) ?></p>
-      <?php endif; ?>
-      <?php if ($csrf !== ''): ?>
-      <form action="contato.php" method="post">
-        <input type="hidden" name="csrf" value="<?= escape($csrf) ?>">
-        <div class="form-pair">
-          <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" maxlength="120" value="<?= escape($values['nome']) ?>" required></div>
-          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" value="<?= escape($values['email']) ?>" required></div>
-        </div>
-        <div class="field"><label for="assunto">Assunto</label><input id="assunto" name="assunto" maxlength="160" value="<?= escape($values['assunto']) ?>" required></div>
-        <div class="field"><label for="conteudo-mensagem">Conteúdo</label><textarea id="conteudo-mensagem" name="conteudo" rows="6" maxlength="5000" required><?= escape($values['conteudo']) ?></textarea></div>
-        <button type="submit" class="button">Enviar mensagem <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
-      </form>
-      <?php endif; ?>
+
+  <section class="contact" aria-labelledby="form-title">
+    <div class="container contact-grid">
+      <aside class="contact-aside">
+        <h2>Como funciona</h2>
+        <p>Conte qual é o problema, quem será beneficiado e o que você espera alcançar. A equipe usa essas informações para avaliar a demanda e responder pelo e-mail informado.</p>
+        <ol class="steps">
+          <li>
+            <span class="step-number" aria-hidden="true">1</span>
+            <div><h3>Descreva a demanda</h3><p>Explique o contexto, o problema e o resultado esperado.</p></div>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">2</span>
+            <div><h3>Avaliação da equipe</h3><p>A FicTech verifica a aderência a uma das quatro frentes de extensão.</p></div>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">3</span>
+            <div><h3>Retorno por e-mail</h3><p>A equipe entra em contato pelo endereço informado para alinhar os próximos passos.</p></div>
+          </li>
+        </ol>
+        <a class="arrow-link" href="quem-somos.html#frentes">Conhecer as frentes de extensão <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      </aside>
+
+      <div class="form-card">
+        <h2 id="form-title">Envie sua mensagem</h2>
+        <?php if ($notice): ?>
+          <p class="notice" role="status"><?= escape($notice) ?></p>
+        <?php endif; ?>
+        <?php if ($error): ?>
+          <p class="notice notice-error" role="alert"><?= escape($error) ?></p>
+        <?php endif; ?>
+        <?php if ($csrf !== ''): ?>
+        <form action="contato.php" method="post">
+          <input type="hidden" name="csrf" value="<?= escape($csrf) ?>">
+          <div class="form-pair">
+            <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" maxlength="120" value="<?= escape($values['nome']) ?>" required></div>
+            <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" value="<?= escape($values['email']) ?>" required></div>
+          </div>
+          <div class="field"><label for="assunto">Assunto</label><input id="assunto" name="assunto" maxlength="160" value="<?= escape($values['assunto']) ?>" required></div>
+          <div class="field"><label for="conteudo-mensagem">Conteúdo</label><textarea id="conteudo-mensagem" name="conteudo" rows="6" maxlength="5000" required><?= escape($values['conteudo']) ?></textarea></div>
+          <button type="submit" class="button">Enviar mensagem <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+        </form>
+        <?php endif; ?>
+      </div>
     </div>
   </section>
 </main>
-<footer class="site-footer"><div class="container footer-inner">
-  <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-  <p>Projeto de extensão do IFSP Campus Guarulhos</p>
-  <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos">Localização do campus <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
-</div></footer>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+      <p>Projeto de curricularização da extensão do curso de ADS — IFSP Campus Guarulhos.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="index.html">Início</a>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="personas.html">Equipe</a>
+      <a href="contato.php" aria-current="page">Contato</a>
+    </nav>
+    <div class="footer-meta">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos" target="_blank" rel="noopener">Localização do campus</a>
+      <p>Av. Salgado Filho, 3501<br>Guarulhos – SP</p>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 FicTech</p>
+      <p>Extensão acadêmica · IFSP Campus Guarulhos</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

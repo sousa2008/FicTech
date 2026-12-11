@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090511">
-  <meta name="description" content="Conheça a FicTech e suas ações de extensão no IFSP Campus Guarulhos.">
+  <meta name="theme-color" content="#FAF9FC">
+  <meta name="description" content="Conheça a FicTech, startup acadêmica de extensão do IFSP Campus Guarulhos, e suas quatro frentes de atuação.">
   <title>Extensão acadêmica no IFSP Guarulhos | FicTech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,8 +16,11 @@
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true"></span></button>
+    <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span>Menu</span>
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
     <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
       <a href="index.html" aria-current="page">Início</a>
       <a href="quem-somos.html">Quem somos</a>
@@ -27,56 +30,161 @@
   </div>
 </header>
 <main id="conteudo">
-  <section class="hero container" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <p class="eyebrow">Extensão acadêmica · IFSP Guarulhos</p>
-      <h1 id="hero-title">Tecnologia do campus <em>para a comunidade.</em></h1>
-      <p class="lead">Somos estudantes de Análise e Desenvolvimento de Sistemas. Ajudamos a comunidade e organizações de Guarulhos a resolver desafios com tecnologia.</p>
-      <div class="hero-actions"><a class="button" href="contato.php">Apresentar uma demanda <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="text-link" href="#acoes">Explorar as ações</a></div>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Tecnologia do campus <span class="accent">para a comunidade.</span></h1>
+        <p class="lead">Somos estudantes de Análise e Desenvolvimento de Sistemas do IFSP Campus Guarulhos. Aproximamos a engenharia de software acadêmica das demandas reais de empresas, organizações e moradores da região.</p>
+        <div class="hero-actions">
+          <a class="button" href="contato.php">Apresentar uma demanda <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a class="text-link" href="quem-somos.html">Conhecer a FicTech <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <p class="hero-note">Extensão acadêmica · IFSP Campus Guarulhos</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="imgs/Foto_grupo.png" alt="Equipe FicTech reunida em frente ao IFSP Campus Guarulhos" width="1070" height="856" fetchpriority="high">
+        <figcaption>Equipe FicTech · IFSP Campus Guarulhos</figcaption>
+      </figure>
     </div>
-    <figure class="group-photo"><img src="img/Foto_grupo.png" alt="Integrantes da FicTech em frente ao IFSP Campus Guarulhos" fetchpriority="high"><figcaption><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> IFSP Campus Guarulhos</figcaption></figure>
   </section>
-  <section class="section container" id="institucional" aria-labelledby="institucional-title">
-    <div class="section-heading"><p class="eyebrow">Visão geral</p><h2 id="institucional-title">Missão, Visão e Valores</h2></div>
-    <div class="pillar-grid">
-      <article class="card pillar"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Missão</h3><p>Desenvolver soluções de software acessíveis que aproximem a formação acadêmica das demandas reais de Guarulhos e região.</p></article>
-      <article class="card pillar"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Visão</h3><p>Ser referência acadêmica em governança de dados, automação e desenvolvimento de software.</p></article>
-      <article class="card pillar"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 21-9-9 4-7h10l4 7-9 9Zm-9-9h18M7 5l5 16 5-16"/></svg></span><h3>Valores</h3><p>Rigor técnico, transparência, colaboração, qualidade de código e cuidado com a segurança de dados.</p></article>
-    </div>
-  </section>
-  <section class="section section-tinted" id="acoes" aria-labelledby="acoes-title">
+
+  <section class="band" id="institucional" aria-labelledby="institucional-title">
     <div class="container">
-      <div class="section-heading"><p class="eyebrow">Ações de extensão</p><h2 id="acoes-title">Como podemos ajudar</h2></div>
-      <div class="action-grid">
-        <article class="card action-card"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="5.5"/><path d="m15 15 5 5M8.5 11l1.5 1.5 3-3"/></svg></span><h3>Consultoria</h3><p>Diagnóstico e orientação técnica para decidir os próximos passos de um projeto.</p><a class="text-link card-link" href="quem-somos.html#consultoria" aria-label="Saiba mais sobre Consultoria">Saiba mais <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></article>
-        <article class="card action-card"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5L2 10Zm4 2v5c3 2 9 2 12 0v-5m4-2v6"/></svg></span><h3>Capacitação</h3><p>Oficinas para aprender tecnologia resolvendo problemas do dia a dia.</p><a class="text-link card-link" href="quem-somos.html#capacitacao" aria-label="Saiba mais sobre Capacitação">Saiba mais <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></article>
-        <article class="card action-card"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10m-10 5h3m4 0h3"/></svg></span><h3>Prestação de Serviço</h3><p>Apoio técnico pontual para melhorar ou integrar soluções existentes.</p><a class="text-link card-link" href="quem-somos.html#prestacao-de-servico" aria-label="Saiba mais sobre Prestação de Serviço">Saiba mais <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></article>
-        <article class="card action-card"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span><h3>Projetos de Engenharia</h3><p>Desenvolvimento de software sob medida, da definição do problema aos testes.</p><a class="text-link card-link" href="quem-somos.html#projetos-de-engenharia" aria-label="Saiba mais sobre Projetos de Engenharia">Saiba mais <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></article>
+      <div class="institutional-head">
+        <h2 id="institucional-title">O que nos move</h2>
+        <p>Uma startup acadêmica com uma pergunta simples: como o conhecimento produzido no campus pode resolver problemas reais da comunidade?</p>
+      </div>
+      <div class="tenets">
+        <article class="tenet">
+          <h3>Missão</h3>
+          <p>Desenvolver soluções tecnológicas inteligentes, aproximando a engenharia de software acadêmica das demandas reais da comunidade e das empresas de Guarulhos.</p>
+        </article>
+        <article class="tenet">
+          <h3>Visão</h3>
+          <p>Ser referência acadêmica em governança de dados, automação e desenvolvimento de software.</p>
+        </article>
+        <article class="tenet">
+          <h3>Valores</h3>
+          <p>Rigor técnico, transparência, colaboração, qualidade de código e cuidado com a segurança de dados.</p>
+        </article>
       </div>
     </div>
   </section>
-  <section class="section container" id="equipe" aria-labelledby="equipe-title">
-    <div class="section-heading section-heading-split"><div><p class="eyebrow">Equipe</p><h2 id="equipe-title">Quem faz a FicTech</h2></div><a class="text-link" href="personas.html">Ver todos os perfis <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
-    <div class="team-grid">
-      <a class="team-card" href="personas.html#lucas"><img class="portrait portrait-lucas" src="img/lucas.jfif" alt="" loading="lazy"><div class="team-copy"><h3>Lucas de Sousa e Silva</h3><p>Scrum Master líder e back-end</p></div></a>
-      <a class="team-card" href="personas.html#joao"><img class="portrait portrait-joao" src="img/joao.jpeg" alt="" loading="lazy"><div class="team-copy"><h3>João Vitor Souza da Silva</h3><p>Scrum Master suplente e back-end</p></div></a>
-      <a class="team-card" href="personas.html#enzo"><img class="portrait portrait-enzo" src="img/enzo.jpeg" alt="" loading="lazy"><div class="team-copy"><h3>Enzo Gabriel Cortinove Gomes</h3><p>Desenvolvimento front-end</p></div></a>
-      <a class="team-card" href="personas.html#gustavo"><img class="portrait portrait-gustavo" src="img/gustavo.jpeg" alt="" loading="lazy"><div class="team-copy"><h3>Gustavo Menezes Garcia</h3><p>Banco de dados e testes</p></div></a>
-      <a class="team-card" href="personas.html#nikolas"><img class="portrait portrait-nikolas" src="img/nikolas.jpeg" alt="" loading="lazy"><div class="team-copy"><h3>Nikolas Alcantara Deodato</h3><p>Desenvolvimento front-end e segurança</p></div></a>
+
+  <section class="section" id="acoes" aria-labelledby="acoes-title">
+    <div class="container">
+      <div class="actions-head">
+        <h2 id="acoes-title">Quatro frentes de extensão.</h2>
+        <p>Cada frente nasce da escuta da comunidade e termina em conhecimento aplicado, com acompanhamento da equipe e vínculo com o IFSP.</p>
+      </div>
+      <div class="actions-grid">
+        <article class="action">
+          <span class="action-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="5.5"/><path d="m15 15 5 5M8.5 11l1.5 1.5 3-3"/></svg></span>
+          <div>
+            <h3>Consultoria</h3>
+            <p>Diagnóstico e orientação técnica para decidir os próximos passos de um projeto.</p>
+          </div>
+          <a class="arrow-link" href="quem-somos.html#consultoria" aria-label="Conhecer a frente: Consultoria">Conhecer a frente <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </article>
+        <article class="action">
+          <span class="action-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5L2 10Zm4 2v5c3 2 9 2 12 0v-5m4-2v6"/></svg></span>
+          <div>
+            <h3>Capacitação</h3>
+            <p>Oficinas práticas para aprender tecnologia resolvendo problemas do dia a dia.</p>
+          </div>
+          <a class="arrow-link" href="quem-somos.html#capacitacao" aria-label="Conhecer a frente: Capacitação">Conhecer a frente <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </article>
+        <article class="action">
+          <span class="action-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10m-10 5h3m4 0h3"/></svg></span>
+          <div>
+            <h3>Prestação de Serviço</h3>
+            <p>Apoio técnico pontual para melhorar, organizar ou integrar soluções existentes.</p>
+          </div>
+          <a class="arrow-link" href="quem-somos.html#prestacao-de-servico" aria-label="Conhecer a frente: Prestação de Serviço">Conhecer a frente <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </article>
+        <article class="action">
+          <span class="action-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span>
+          <div>
+            <h3>Projetos de Engenharia</h3>
+            <p>Desenvolvimento de software sob medida, da definição do problema aos testes.</p>
+          </div>
+          <a class="arrow-link" href="quem-somos.html#projetos-de-engenharia" aria-label="Conhecer a frente: Projetos de Engenharia">Conhecer a frente <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </article>
+      </div>
     </div>
   </section>
-  <section class="section container campus-section" id="localizacao" aria-labelledby="localizacao-title">
-    <div class="card campus">
-      <span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-      <div><p class="eyebrow">Localização</p><h2 id="localizacao-title">IFSP Campus Guarulhos</h2><address>Av. Salgado Filho, 3501 · Guarulhos – SP, 07115-000</address></div>
-      <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos">Abrir no mapa <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+
+  <section class="section" id="equipe" aria-labelledby="equipe-title">
+    <div class="container">
+      <div class="split-head">
+        <h2 id="equipe-title">Quem faz a FicTech</h2>
+        <div class="split-aside">
+          <p>Cinco estudantes de ADS com funções complementares entre gestão, back-end, front-end, dados e testes.</p>
+          <a class="arrow-link" href="personas.html">Ver todos os perfis <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="team-grid">
+        <a class="team-card" href="personas.html#lucas">
+          <span class="team-photo"><img src="imgs/lucas.jfif" alt="" width="500" height="500" loading="lazy"></span>
+          <span class="team-name">Lucas de Sousa e Silva</span>
+          <span class="team-role">Scrum Master líder · Back-end</span>
+        </a>
+        <a class="team-card" href="personas.html#joao">
+          <span class="team-photo"><img src="imgs/joao.jpeg" alt="" width="720" height="1280" loading="lazy"></span>
+          <span class="team-name">João Vitor Souza da Silva</span>
+          <span class="team-role">Scrum Master suplente · Back-end</span>
+        </a>
+        <a class="team-card" href="personas.html#enzo">
+          <span class="team-photo"><img src="imgs/enzo.jpeg" alt="" width="288" height="288" loading="lazy"></span>
+          <span class="team-name">Enzo Gabriel Cortinove Gomes</span>
+          <span class="team-role">Desenvolvimento front-end</span>
+        </a>
+        <a class="team-card" href="personas.html#gustavo">
+          <span class="team-photo"><img src="imgs/gustavo.jpeg" alt="" width="900" height="1600" loading="lazy"></span>
+          <span class="team-name">Gustavo Menezes Garcia</span>
+          <span class="team-role">Banco de dados · Testes</span>
+        </a>
+        <a class="team-card" href="personas.html#nikolas">
+          <span class="team-photo"><img src="imgs/nikolas.jpeg" alt="" width="904" height="1600" loading="lazy"></span>
+          <span class="team-name">Nikolas Alcantara Deodato</span>
+          <span class="team-role">Front-end · Segurança</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="campus" id="localizacao" aria-labelledby="localizacao-title">
+    <div class="container campus-grid">
+      <h2 id="localizacao-title">O campus é o nosso ponto de partida.</h2>
+      <div class="campus-info">
+        <p class="campus-name">IFSP Campus Guarulhos</p>
+        <address>Av. Salgado Filho, 3501 · Guarulhos – SP, 07115-000</address>
+        <a class="button button-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos" target="_blank" rel="noopener">Abrir no Google Maps <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+      </div>
     </div>
   </section>
 </main>
-<footer class="site-footer"><div class="container footer-inner">
-  <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-  <p>Projeto de extensão do IFSP Campus Guarulhos</p>
-  <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos">Localização do campus <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
-</div></footer>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+      <p>Projeto de curricularização da extensão do curso de ADS — IFSP Campus Guarulhos.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="quem-somos.html">Quem somos</a>
+      <a href="personas.html">Equipe</a>
+      <a href="contato.php">Contato</a>
+    </nav>
+    <div class="footer-meta">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos" target="_blank" rel="noopener">Localização do campus</a>
+      <p>Av. Salgado Filho, 3501<br>Guarulhos – SP</p>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 FicTech</p>
+      <p>Extensão acadêmica · IFSP Campus Guarulhos</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

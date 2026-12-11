@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090511">
-  <meta name="description" content="História da FicTech e suas quatro frentes de extensão.">
+  <meta name="theme-color" content="#FAF9FC">
+  <meta name="description" content="A história da FicTech na extensão do IFSP Campus Guarulhos e as quatro frentes de atuação.">
   <title>Quem somos | FicTech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,8 +16,11 @@
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true"></span></button>
+    <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span>Menu</span>
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
     <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
       <a href="index.html">Início</a>
       <a href="quem-somos.html" aria-current="page">Quem somos</a>
@@ -27,30 +30,134 @@
   </div>
 </header>
 <main id="conteudo">
-  <section class="page-intro container">
-    <p class="eyebrow">Quem somos</p>
-    <h1>Da sala de aula à comunidade.</h1>
-    <p class="lead">A FicTech é uma iniciativa acadêmica de extensão do curso de Análise e Desenvolvimento de Sistemas do IFSP Campus Guarulhos.</p>
+  <section class="page-intro" aria-labelledby="page-title">
+    <div class="container page-intro-grid">
+      <h1 id="page-title">Da sala de aula à comunidade.</h1>
+      <p class="lead">A FicTech é uma iniciativa acadêmica de extensão do curso de Análise e Desenvolvimento de Sistemas do IFSP Campus Guarulhos.</p>
+    </div>
   </section>
-  <section class="container story" aria-labelledby="historia-title">
-    <figure class="group-photo"><img src="img/Foto_grupo.png" alt="Integrantes da FicTech em frente ao IFSP Campus Guarulhos" fetchpriority="high"><figcaption><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> IFSP Campus Guarulhos</figcaption></figure>
-    <div class="story-copy"><h2 id="historia-title">Nossa origem no IFSP</h2><p>A FicTech nasceu da curricularização da extensão, que integra ao curso atividades desenvolvidas em diálogo com a comunidade. No Campus Guarulhos, essa proposta levou a equipe de ADS a aplicar conhecimentos de desenvolvimento, dados e gestão de projetos em demandas da região.</p><p>A equipe escuta empresas, parceiros e moradores para entender cada situação e avaliar o que pode ser feito em conjunto. As atividades são organizadas em quatro frentes de extensão.</p></div>
+
+  <section class="story" aria-labelledby="historia-title">
+    <div class="container story-grid">
+      <figure class="story-figure">
+        <img src="imgs/Foto_grupo.png" alt="Integrantes da FicTech em frente ao IFSP Campus Guarulhos" width="1070" height="856" fetchpriority="high">
+        <figcaption>Equipe FicTech · IFSP Campus Guarulhos</figcaption>
+      </figure>
+      <div class="story-copy">
+        <h2 id="historia-title">Nossa origem no IFSP</h2>
+        <p>A FicTech nasceu da curricularização da extensão, que integra ao curso atividades desenvolvidas em diálogo com a comunidade. No Campus Guarulhos, essa proposta levou a equipe de ADS a aplicar conhecimentos de desenvolvimento, dados e gestão de projetos em demandas da região.</p>
+        <p>A equipe escuta empresas, parceiros e moradores para entender cada situação e avaliar o que pode ser feito em conjunto. As atividades são organizadas em quatro frentes de extensão.</p>
+        <p>As demandas são tratadas como projetos: escuta, definição de escopo, desenvolvimento acompanhado e devolutiva para a comunidade. É assim que o conhecimento do campus encontra o problema real.</p>
+      </div>
+    </div>
   </section>
-  <section class="section container" aria-labelledby="frentes-title">
-    <div class="section-heading"><h2 id="frentes-title">Frentes de extensão</h2></div>
-    <nav class="jump-nav" aria-label="Ir para uma frente de extensão"><a href="#consultoria">Consultoria</a><a href="#capacitacao">Capacitação</a><a href="#prestacao-de-servico">Prestação de Serviço</a><a href="#projetos-de-engenharia">Projetos de Engenharia</a></nav>
-    <div class="detail-list">
-      <article class="card detail-card" id="consultoria"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="5.5"/><path d="m15 15 5 5M8.5 11l1.5 1.5 3-3"/></svg></span><div><h3>Consultoria</h3><p class="detail-summary">Diagnóstico e orientação técnica para decidir os próximos passos de um projeto.</p><p>Começamos entendendo o problema, o processo atual e os recursos disponíveis. Podemos avaliar sistemas, bancos de dados e fluxos de trabalho para identificar gargalos e propor melhorias que façam sentido para a organização.</p><details><summary>Veja um exemplo</summary><p>Revisar um processo que depende de várias planilhas e indicar quais etapas podem ser automatizadas primeiro.</p></details><a class="text-link" href="contato.php">Conversar com a equipe <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article>
-      <article class="card detail-card" id="capacitacao"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5L2 10Zm4 2v5c3 2 9 2 12 0v-5m4-2v6"/></svg></span><div><h3>Capacitação</h3><p class="detail-summary">Oficinas para aprender tecnologia resolvendo problemas do dia a dia.</p><p>Preparamos atividades práticas de acordo com o nível do público e com a necessidade do demandante. Os temas podem incluir lógica de programação, organização de dados, bancos de dados ou desenvolvimento web.</p><details><summary>Veja um exemplo</summary><p>Uma oficina em que os participantes aprendem a estruturar e consultar uma base de dados simples.</p></details><a class="text-link" href="contato.php">Conversar com a equipe <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article>
-      <article class="card detail-card" id="prestacao-de-servico"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10m-10 5h3m4 0h3"/></svg></span><div><h3>Prestação de Serviço</h3><p class="detail-summary">Apoio técnico pontual para melhorar ou integrar soluções existentes.</p><p>Delimitamos a demanda com o parceiro e avaliamos a viabilidade antes de iniciar. O trabalho pode envolver corrigir um problema, melhorar um fluxo, integrar ferramentas ou organizar uma base de dados que a equipe já usa.</p><details><summary>Veja um exemplo</summary><p>Integrar uma ferramenta de cadastro a um sistema existente para reduzir o trabalho de digitação.</p></details><a class="text-link" href="contato.php">Conversar com a equipe <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article>
-      <article class="card detail-card" id="projetos-de-engenharia"><span class="icon-tile"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span><div><h3>Projetos de Engenharia</h3><p class="detail-summary">Desenvolvimento de software sob medida, da definição do problema aos testes.</p><p>Trabalhamos com o demandante para definir requisitos e priorizar as funcionalidades. Conforme a viabilidade e o calendário acadêmico, desenvolvemos protótipos e aplicações, incluindo interface, back-end e banco de dados.</p><details><summary>Veja um exemplo</summary><p>Prototipar um sistema para registrar solicitações e acompanhar a situação de cada atendimento.</p></details><a class="text-link" href="contato.php">Conversar com a equipe <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article>
+
+  <section class="fronts-section" id="frentes" aria-labelledby="frentes-title">
+    <div class="container">
+      <nav class="jump-nav" aria-label="Ir para uma frente de extensão">
+        <span class="jump-label">Frentes</span>
+        <a href="#consultoria">Consultoria</a>
+        <a href="#capacitacao">Capacitação</a>
+        <a href="#prestacao-de-servico">Prestação de Serviço</a>
+        <a href="#projetos-de-engenharia">Projetos de Engenharia</a>
+      </nav>
+      <h2 id="frentes-title">Quatro frentes de extensão</h2>
+      <div class="fronts">
+        <article class="front" id="consultoria" aria-labelledby="consultoria-title">
+          <div class="front-rail">
+            <span class="front-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="5.5"/><path d="m15 15 5 5M8.5 11l1.5 1.5 3-3"/></svg></span>
+            <h3 id="consultoria-title">Consultoria</h3>
+          </div>
+          <div class="front-body">
+            <p class="front-summary">Diagnóstico e orientação técnica para decidir os próximos passos de um projeto.</p>
+            <p>Começamos entendendo o problema, o processo atual e os recursos disponíveis. Podemos avaliar sistemas, bancos de dados e fluxos de trabalho para identificar gargalos e propor melhorias que façam sentido para a organização.</p>
+            <div class="example">
+              <p class="example-label">Na prática</p>
+              <p>Revisar um processo que depende de várias planilhas e indicar quais etapas podem ser automatizadas primeiro.</p>
+            </div>
+            <a class="arrow-link" href="contato.php">Conversar sobre consultoria <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="front" id="capacitacao" aria-labelledby="capacitacao-title">
+          <div class="front-rail">
+            <span class="front-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5L2 10Zm4 2v5c3 2 9 2 12 0v-5m4-2v6"/></svg></span>
+            <h3 id="capacitacao-title">Capacitação</h3>
+          </div>
+          <div class="front-body">
+            <p class="front-summary">Oficinas para aprender tecnologia resolvendo problemas do dia a dia.</p>
+            <p>Preparamos atividades práticas de acordo com o nível do público e com a necessidade do demandante. Os temas podem incluir lógica de programação, organização de dados, bancos de dados ou desenvolvimento web.</p>
+            <div class="example">
+              <p class="example-label">Na prática</p>
+              <p>Uma oficina em que os participantes aprendem a estruturar e consultar uma base de dados simples.</p>
+            </div>
+            <a class="arrow-link" href="contato.php">Conversar sobre capacitação <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="front" id="prestacao-de-servico" aria-labelledby="prestacao-title">
+          <div class="front-rail">
+            <span class="front-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10m-10 5h3m4 0h3"/></svg></span>
+            <h3 id="prestacao-title">Prestação de Serviço</h3>
+          </div>
+          <div class="front-body">
+            <p class="front-summary">Apoio técnico pontual para melhorar ou integrar soluções existentes.</p>
+            <p>Delimitamos a demanda com o parceiro e avaliamos a viabilidade antes de iniciar. O trabalho pode envolver corrigir um problema, melhorar um fluxo, integrar ferramentas ou organizar uma base de dados que a equipe já usa.</p>
+            <div class="example">
+              <p class="example-label">Na prática</p>
+              <p>Integrar uma ferramenta de cadastro a um sistema existente para reduzir o trabalho de digitação.</p>
+            </div>
+            <a class="arrow-link" href="contato.php">Conversar sobre prestação de serviço <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="front" id="projetos-de-engenharia" aria-labelledby="projetos-title">
+          <div class="front-rail">
+            <span class="front-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span>
+            <h3 id="projetos-title">Projetos de Engenharia</h3>
+          </div>
+          <div class="front-body">
+            <p class="front-summary">Desenvolvimento de software sob medida, da definição do problema aos testes.</p>
+            <p>Trabalhamos com o demandante para definir requisitos e priorizar as funcionalidades. Conforme a viabilidade e o calendário acadêmico, desenvolvemos protótipos e aplicações, incluindo interface, back-end e banco de dados.</p>
+            <div class="example">
+              <p class="example-label">Na prática</p>
+              <p>Prototipar um sistema para registrar solicitações e acompanhar a situação de cada atendimento.</p>
+            </div>
+            <a class="arrow-link" href="contato.php">Conversar sobre projetos de engenharia <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="container closing-inner">
+      <h2 id="closing-title">Uma demanda pode virar um projeto.</h2>
+      <a class="button" href="contato.php">Falar com a equipe <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
     </div>
   </section>
 </main>
-<footer class="site-footer"><div class="container footer-inner">
-  <a class="brand" href="index.html" aria-label="FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span> Fic<span class="brand-accent">Tech</span></a>
-  <p>Projeto de extensão do IFSP Campus Guarulhos</p>
-  <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos">Localização do campus <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
-</div></footer>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="F.FicTech, início"><span class="brand-mark" aria-hidden="true">F<span>.</span></span><span class="brand-word">Fic<span class="brand-accent">Tech</span></span></a>
+      <p>Projeto de curricularização da extensão do curso de ADS — IFSP Campus Guarulhos.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="index.html">Início</a>
+      <a href="quem-somos.html" aria-current="page">Quem somos</a>
+      <a href="personas.html">Equipe</a>
+      <a href="contato.php">Contato</a>
+    </nav>
+    <div class="footer-meta">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=IFSP%20Campus%20Guarulhos" target="_blank" rel="noopener">Localização do campus</a>
+      <p>Av. Salgado Filho, 3501<br>Guarulhos – SP</p>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 FicTech</p>
+      <p>Extensão acadêmica · IFSP Campus Guarulhos</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
